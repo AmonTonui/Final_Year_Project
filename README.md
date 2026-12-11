@@ -1,4 +1,3 @@
-# Final_Year_Project
 # Predicting UK Elections Using Self-Organizing Maps (SOM)
 
 <img width="452" height="400" alt="image" src="https://github.com/user-attachments/assets/83776c80-7bc1-4bef-924d-d015bbd029bd" />
